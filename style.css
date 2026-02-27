@@ -1,0 +1,96 @@
+/* @import url('https://fonts.googleapis.com/css?family=Poppins|Ubuntu&display=swap'); */
+
+.navbar-brand img {
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
+.navbar {
+    background-color: #F4F5FA;
+    border-bottom: 1px solid rgba(65, 89, 164, .15);
+}
+
+.h80vh {
+    height: 80vh;
+}
+
+.h100vh {
+    height: 100vh;
+}
+
+#about,
+#contact {
+    background-color: #354FA4;
+}
+
+#home {
+    background-image: url(img/banner.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    background: #eee;
+    font-family: 'Ubuntu', sans-serif
+}
+
+.box {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px
+}
+
+.our-services {
+    padding-bottom: 30px;
+    padding: 0 60px;
+    min-height: 198px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #fff;
+    transition: all .4s ease-in-out;
+    box-shadow: 0 0 25px 0 rgba(20, 27, 202, .17)
+}
+
+.our-services:hover h4,
+.our-services:hover p {
+    color: #fff
+}
+
+.settings:hover {
+    box-shadow: 0 0 25px 0 rgba(20, 27, 201, .05);
+    cursor: pointer;
+    background-image: linear-gradient(-45deg, #708cca 0%, #260972 100%)
+}
+
+.box p {
+    padding-bottom: 30px;
+    padding-top: 5px;
+}
+
+.circle {
+	margin: 0 auto;
+    border: none;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #260972 ;
+}
+
+.our-services {
+    padding-top: 10px;
+}
+
+.settings h4 {
+    padding-top: 5px;
+}
